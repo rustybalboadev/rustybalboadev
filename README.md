@@ -52,31 +52,3 @@
 </td>
 </tr>
 </table>
-
-<h3 align="center">Currently Listening</h3>
-
----
-
-<p align="center">
-  <img
-    src="https://last-fm-track-ochre.vercel.app/api/now-playing"
-    alt="Now playing on Last.fm"
-    width="810"
-    height="203"
-  >
-</p>
-
-<h3 align="center">What I've Been Listening to This Week</h3>
-
----
-
-<br>
-
-<p align="center">
-  <img
-    src="https://last-fm-track-ochre.vercel.app/api/top-tracks"
-    alt="Top tracks from the last seven days"
-    width="774"
-    height="605"
-  >
-</p>
